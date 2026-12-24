@@ -480,10 +480,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .contact h2 { color: var(--gold); text-align: center; }
 .contact .divider { margin-bottom: 2.5rem; }
-.contact__grid { display: grid; gap: 3rem; }
-@media (min-width: 820px) {
-  .contact__grid { grid-template-columns: 1fr 1fr; gap: 4rem; }
-}
+.contact__grid { display: grid; gap: 3rem; max-width: 520px; margin: 0 auto; }
 .contact h3 {
   position: relative;
   padding-bottom: 0.8rem;
@@ -507,33 +504,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .icon-list a:hover { color: var(--white); }
 .icon-list address { font-style: normal; }
 .contact .btn { margin: 0.25rem 0 1.5rem; }
-
-/* ---------- Form ---------- */
-.form { display: grid; gap: 1rem; }
-.form__row { display: grid; gap: 1rem; }
-@media (min-width: 560px) { .form__row--2 { grid-template-columns: 1fr 1fr; } }
-.form label { display: block; margin-bottom: 0.25rem; font-size: 0.95rem; }
-.form input,
-.form textarea {
-  width: 100%;
-  padding: 0.8rem 1rem;
-  font: inherit;
-  color: var(--white);
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  border-radius: var(--radius);
-}
-.form input::placeholder,
-.form textarea::placeholder { color: rgba(255, 255, 255, 0.55); }
-.form input:focus,
-.form textarea:focus {
-  outline: none;
-  border-color: var(--gold);
-  box-shadow: 0 0 0 3px rgba(214, 174, 76, 0.35);
-}
-.form textarea { min-height: 150px; resize: vertical; }
-.form__status { min-height: 1.5em; margin: 0; color: var(--gold); }
-.contact .form .btn { justify-self: start; margin: 0; }
 
 /* ---------- Map ---------- */
 .map { background: #333; }
@@ -621,7 +591,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .link-list svg { width: 32px; height: 32px; flex: none; }
 .link-list .fb { color: #1e73be; }
 .link-list .ig { color: #c1357f; }
-.link-list .em { color: var(--ink); }
 .notice {
   padding: 1rem 1.25rem;
   background: rgba(214, 174, 76, 0.18);

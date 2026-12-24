@@ -72,29 +72,4 @@
       if (row.getAttribute("data-day") === today) row.classList.add("is-today");
     });
   }
-
-  /* ---------- Contact form (static site: opens the visitor's email app) ---------- */
-  var form = doc.getElementById("contact-form");
-  if (form) {
-    var status = doc.getElementById("form-status");
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      if (!form.checkValidity()) {
-        form.reportValidity();
-        return;
-      }
-      var data = new FormData(form);
-      var subject = (data.get("subject") || "").toString().trim() || "Website enquiry";
-      var body =
-        (data.get("message") || "").toString().trim() +
-        "\n\n— " + (data.get("name") || "").toString().trim() +
-        " (" + (data.get("email") || "").toString().trim() + ")";
-      var to = form.getAttribute("data-mailto");
-      window.location.href =
-        "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-      if (status) {
-        status.textContent = "Thanks! Your email app should now open with your message ready to send.";
-      }
-    });
-  }
 })();
