@@ -1,9 +1,11 @@
 {
   "name": "The Gambling Man",
   "short_name": "Gambling Man",
+  "description": "Barber and gentleman’s grooming establishment in Ryde, Isle of Wight.",
+  "lang": "en-GB",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#ffffff",
+  "background_color": "#090708",
   "theme_color": "#090708",
   "icons": [
     {

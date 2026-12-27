@@ -6,11 +6,13 @@
 <title>The Gambling Man | Barber in Ryde, Isle of Wight</title>
 <meta name="description" content="The Gambling Man is a barber and gentleman’s grooming establishment in the heart of Ryde, Isle of Wight. Haircuts, skin fades, scissor cuts and razor shape-ups. Book online.">
 <meta name="author" content="The Gambling Man">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#090708">
 <link rel="canonical" href="https://the-gambling-man.co.uk/">
 
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
@@ -21,12 +23,15 @@
 <meta property="og:image" content="https://the-gambling-man.co.uk/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Gambling Man Barber logo">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="The Gambling Man barber shopfront on St Thomas’ Square, Ryde, beside the shop logo">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Gambling Man | Barber in Ryde, Isle of Wight">
 <meta name="twitter:description" content="Bespoke barbering and tailored grooming in the heart of Ryde, Isle of Wight.">
 <meta name="twitter:image" content="https://the-gambling-man.co.uk/assets/img/og-image.jpg">
+<meta name="twitter:image:alt" content="The Gambling Man barber shopfront on St Thomas’ Square, Ryde, beside the shop logo">
 
+<link rel="preload" as="image" href="/assets/img/hero-scissors-1024.webp" imagesrcset="/assets/img/hero-scissors-640.webp 640w, /assets/img/hero-scissors-1024.webp 1024w, /assets/img/hero-scissors-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
 <link rel="preload" href="/assets/fonts/rye-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/trocchi-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/styles.css">
@@ -39,6 +44,17 @@
   "name": "The Gambling Man",
   "description": "Barber and gentleman’s grooming establishment in the heart of Ryde, Isle of Wight.",
   "url": "https://the-gambling-man.co.uk/",
+  "hasMap": "https://maps.google.com/maps?q=5%20St%20Thomas%27%20Square%2C%20Ryde%2C%20PO33%202PJ",
+  "areaServed": { "@type": "City", "name": "Ryde" },
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://booksy.com/en-gb/40862_gambling-man-barbers_barber-shop_860372_ryde",
+      "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+    },
+    "result": { "@type": "Reservation", "name": "Book an appointment" }
+  },
   "image": "https://the-gambling-man.co.uk/assets/img/og-image.jpg",
   "logo": "https://the-gambling-man.co.uk/assets/img/logo.webp",
   "address": {
@@ -58,7 +74,7 @@
   ],
   "sameAs": [
     "https://www.facebook.com/gamblingmaniw",
-    "https://www.instagram.com/gamblingmaniw/"
+    "https://www.instagram.com/gamblingmanbarbers/"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -74,13 +90,13 @@
 }
 </script>
 </head>
-<body>
+<body id="top">
 <a class="skip-link" href="#content">Skip to content</a>
 
 <header class="site-header">
   <div class="container">
     <a class="brand" href="/" aria-label="The Gambling Man – home">
-      <img src="/assets/img/logo-header.png" width="200" height="100" alt="The Gambling Man Barber logo">
+      <img src="/assets/img/logo-header.png" width="200" height="100" alt="The Gambling Man">
     </a>
     <nav class="main-nav" aria-label="Main">
       <ul>
@@ -116,6 +132,7 @@
         <h2 id="about-title">Bespoke barbering and tailored grooming</h2>
         <img class="divider" src="/assets/img/separator.svg" width="351" height="19" alt="" aria-hidden="true">
         <p>We are The Gambling Man. Barber and gentleman’s grooming establishment in the heart of Ryde, Isle of Wight.</p>
+        <p>Whether you want a classic scissor cut, a sharp skin fade, a beard trim with a razor line-up, or a complete restyle, our trained and qualified barbers will tailor the cut to you. Find us at 5 St Thomas’ Square, Ryde, and book your appointment online.</p>
         <a class="btn" href="https://booksy.com/en-gb/40862_gambling-man-barbers_barber-shop_860372_ryde" target="_blank" rel="noopener">Book an appointment</a>
       </div>
       <img class="about__logo" src="/assets/img/logo.webp" width="487" height="534" alt="The Gambling Man Barber logo: a bearded gentleman in profile with a king and an ace of spades playing card" loading="lazy">
@@ -123,7 +140,7 @@
     <img class="divider divider--floral" src="/assets/img/floral-divider.svg" width="361" height="38" alt="" aria-hidden="true">
   </section>
 
-  <section class="section" id="services" aria-labelledby="services-title" style="padding-top:0">
+  <section class="section" id="services" aria-labelledby="services-title">
     <div class="container">
       <div class="section__head">
         <h2 id="services-title">Our services</h2>
@@ -235,7 +252,7 @@
       <img class="divider" src="/assets/img/separator-gold.svg" width="351" height="19" alt="" aria-hidden="true">
       <div class="contact__grid">
         <div>
-          <h3>Contact</h3>
+          <h3>Visit us</h3>
           <ul class="icon-list">
             <li>
               <svg aria-hidden="true"><use href="/assets/img/icons.svg#icon-pin"/></svg>
@@ -247,7 +264,7 @@
             </li>
             <li>
               <svg aria-hidden="true"><use href="/assets/img/icons.svg#icon-instagram"/></svg>
-              <a href="https://www.instagram.com/gamblingmaniw/" target="_blank" rel="noopener">Instagram</a>
+              <a href="https://www.instagram.com/gamblingmanbarbers/" target="_blank" rel="noopener">Instagram</a>
             </li>
           </ul>
           <a class="btn btn--light" href="https://booksy.com/en-gb/40862_gambling-man-barbers_barber-shop_860372_ryde" target="_blank" rel="noopener">Book an appointment</a>
@@ -291,7 +308,7 @@
       <h2 id="footer-follow">Follow us</h2>
       <div class="social">
         <a href="https://www.facebook.com/gamblingmaniw" target="_blank" rel="noopener" aria-label="The Gambling Man on Facebook"><svg aria-hidden="true"><use href="/assets/img/icons.svg#icon-facebook"/></svg></a>
-        <a href="https://www.instagram.com/gamblingmaniw/" target="_blank" rel="noopener" aria-label="The Gambling Man on Instagram"><svg aria-hidden="true"><use href="/assets/img/icons.svg#icon-instagram"/></svg></a>
+        <a href="https://www.instagram.com/gamblingmanbarbers/" target="_blank" rel="noopener" aria-label="The Gambling Man on Instagram"><svg aria-hidden="true"><use href="/assets/img/icons.svg#icon-instagram"/></svg></a>
       </div>
     </section>
   </div>

@@ -29,6 +29,7 @@ lives at `/booking/` to keep the original site's URL.
 
 ## Things to review
 
-- Opening hours differ between the original home page and the original contact page;
-  each page keeps the hours it had. Confirm which are current.
+- Opening hours are confirmed by the owner (Mon 10–6, Tue 10–4, Wed 10–6, Thu/Fri 9–7,
+  Sat 9–5, Sun closed). They appear in both pages' bodies and footers and in the JSON-LD
+  on both pages; update all of them together if they change.
 - Booking links go to Booksy.
