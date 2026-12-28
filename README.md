@@ -35,3 +35,4 @@ lives at `/booking/` to keep the original site's URL.
   Sat 9–5, Sun closed). They appear in both pages' bodies and footers and in the JSON-LD
   on both pages; update all of them together if they change.
 - Booking links go to Booksy.
+- No email on the site
