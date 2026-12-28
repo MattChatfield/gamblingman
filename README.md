@@ -14,7 +14,9 @@ sitemap.xml, robots.txt, site.webmanifest
 
 ## Preview locally
 
-Paths are root-relative (`/assets/...`), so serve the folder from its root:
+Paths are document-relative (`assets/...` on the home page, `../assets/...` on
+`/booking/`), so the site works from a domain root or a sub-path such as
+GitHub Pages (`/gamblingman/`). To preview locally, serve the folder:
 
 ```
 python3 -m http.server 8000     # then open http://localhost:8000
@@ -24,7 +26,7 @@ Opening the files directly with `file://` will not load the CSS/images.
 
 ## Deploying
 
-Upload the folder contents to the web root of any static host. The contact page
+Upload the folder contents to any static host (web root or sub-path). The contact page
 lives at `/booking/` to keep the original site's URL.
 
 ## Things to review
