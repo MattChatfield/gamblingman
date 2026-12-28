@@ -9,8 +9,14 @@ assets/css/styles.css All styles (palette + fonts from the original theme)
 assets/js/main.js     Hero slideshow, "today" highlight in opening hours
 assets/fonts/         Self-hosted Rye, Trocchi, Playfair Display (latin, woff2)
 assets/img/           Optimised WebP images, SVG icon sprite, logo, favicons
+favicon.ico           Multi-size (16/32/48) icon at the site root for crawlers/old browsers
 sitemap.xml, robots.txt, site.webmanifest
 ```
+
+Icons (a gold spade on the brand's near-black `#090708`) live in `assets/img/`:
+`favicon.svg`, `favicon-32.png`, `favicon-48.png`, `apple-touch-icon.png`,
+`icon-192.png`, `icon-512.png` and `icon-maskable-512.png` (extra padding for Android's
+adaptive icon mask).
 
 ## Preview locally
 
