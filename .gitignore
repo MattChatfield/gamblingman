@@ -88,3 +88,345 @@ $RECYCLE.BIN/
 .fuse_hidden*
 .nfs*
 .Trash-*
+
+
+# -----------------------------------------------------------------------------
+# Editors and IDEs
+# -----------------------------------------------------------------------------
+# VS Code (shared project config is kept; personal state is ignored)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+*.code-workspace
+.history/
+*.vsix
+
+# JetBrains (IntelliJ, WebStorm, PyCharm, PhpStorm, ...)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Vim / Neovim
+*.swp
+*.swo
+*.swn
+Session.vim
+.netrwhist
+
+# Emacs
+\#*\#
+.\#*
+*.elc
+auto-save-list/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Generic editor leftovers
+*.bak
+*.orig
+*.rej
+*.tmp
+*.temp
+
+
+# -----------------------------------------------------------------------------
+# Logs and runtime data
+# -----------------------------------------------------------------------------
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.pid
+*.pid.lock
+*.seed
+pids/
+
+
+# -----------------------------------------------------------------------------
+# Node.js / JavaScript / TypeScript
+# (package-lock.json, yarn.lock and pnpm-lock.yaml SHOULD be committed)
+# -----------------------------------------------------------------------------
+node_modules/
+jspm_packages/
+bower_components/
+.npm/
+.eslintcache
+.stylelintcache
+.prettiercache
+*.tsbuildinfo
+.node_repl_history
+*.tgz
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+.pnpm-store/
+.turbo/
+.parcel-cache/
+
+# Framework build output and caches
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.astro/
+.angular/
+.docusaurus/
+.vercel/
+.netlify/
+.serverless/
+.firebase/
+.expo/
+.vite/
+.sass-cache/
+storybook-static/
+
+
+
+# -----------------------------------------------------------------------------
+# Python
+# (commit requirements.txt, poetry.lock, uv.lock, Pipfile.lock)
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg
+*.egg-info/
+.eggs/
+.installed.cfg
+MANIFEST
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+.dmypy.json
+dmypy.json
+.tox/
+.nox/
+.hypothesis/
+.ipynb_checkpoints/
+.pdm-python
+.pdm-build/
+celerybeat-schedule
+celerybeat.pid
+
+
+# -----------------------------------------------------------------------------
+# PHP / Composer / WordPress
+# (composer.lock SHOULD be committed for applications)
+# -----------------------------------------------------------------------------
+vendor/
+.phpunit.result.cache
+.phpunit.cache/
+.php-cs-fixer.cache
+.php_cs.cache
+.phpcs-cache
+.phpstan.cache
+auth.json
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/backups/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+
+
+# -----------------------------------------------------------------------------
+# Ruby / Jekyll
+# -----------------------------------------------------------------------------
+*.gem
+*.rbc
+.bundle/
+.byebug_history
+.rspec_status
+.yardoc/
+_yardoc/
+.jekyll-cache/
+.jekyll-metadata
+_site/
+
+
+# -----------------------------------------------------------------------------
+# Java / Kotlin / Android / Gradle / Maven
+# -----------------------------------------------------------------------------
+*.class
+*.jar
+*.war
+*.ear
+!gradle/wrapper/gradle-wrapper.jar
+.gradle/
+target/
+hs_err_pid*
+replay_pid*
+local.properties
+*.apk
+*.aab
+*.dex
+.externalNativeBuild/
+.cxx/
+
+
+# -----------------------------------------------------------------------------
+# C / C++ / Rust / Go / .NET
+# -----------------------------------------------------------------------------
+# C / C++
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.dylib
+*.exe
+*.out
+*.gch
+*.pch
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+cmake-build-*/
+
+# Rust (commit Cargo.lock for applications; uncomment the next line for libraries)
+# Cargo.lock
+**/*.rs.bk
+
+# Go
+*.test
+*.prof
+
+# .NET
+[Bb]in/
+[Oo]bj/
+*.nupkg
+.nuget/
+TestResults/
+
+
+
+# -----------------------------------------------------------------------------
+# Build output, test artefacts and coverage
+# NOTE: dist/ and build/ are ignored. If a project deploys committed build
+# output (e.g. GitHub Pages from /dist or /docs), remove or negate them.
+# -----------------------------------------------------------------------------
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.lcov
+lcov.info
+junit.xml
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+cypress/videos/
+cypress/screenshots/
+.lighthouseci/
+
+
+# -----------------------------------------------------------------------------
+# Containers, environment managers and local overrides
+# -----------------------------------------------------------------------------
+docker-compose.override.yml
+.direnv/
+.envrc.local
+*.local
+
+
+# -----------------------------------------------------------------------------
+# Databases and local data
+# -----------------------------------------------------------------------------
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+dump.rdb
+*.sql.gz
+*.sql.bak
+
+
+# -----------------------------------------------------------------------------
+# Archives and backups (usually build artefacts or downloads)
+# -----------------------------------------------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.bz2
+*.xz
+
+
+# -----------------------------------------------------------------------------
+# Scratch and temporary folders
+# -----------------------------------------------------------------------------
+.tmp/
+.temp/
+.cache/
+tmp/
+temp/
+scratch/
+.scratch/
+.hugo_build.lock
+
+
+# -----------------------------------------------------------------------------
+# Design source files (usually kept outside the repo; delete if you version them)
+# -----------------------------------------------------------------------------
+*.psd
+*.ai
+*.sketch
+*.fig
+*.xcf
+*.kra
+
+
+# -----------------------------------------------------------------------------
+# AI assistant and agent local state
+# (instruction files such as AGENTS.md, CLAUDE.md and .clinerules are meant to
+# be committed, so they are NOT listed here)
+# -----------------------------------------------------------------------------
+.cline/
+.claude/settings.local.json
+.cursor/cache/
+.aider*
+.continue/
+.codeium/
+.roo/cache/
+
