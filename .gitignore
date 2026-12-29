@@ -1,0 +1,90 @@
+# =============================================================================
+# General-purpose .gitignore
+# Reusable across projects: delete the sections you don't need.
+# To keep a file that a pattern below would ignore, add a negation line at the
+# bottom of the file, e.g.  !.env.example
+# Check why a file is ignored with:  git check-ignore -v <path>
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# Secrets and credentials (never commit these)
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.ppk
+id_rsa
+id_rsa.pub
+id_dsa
+id_ecdsa
+id_ed25519
+id_ed25519.pub
+.netrc
+.pypirc
+.htpasswd
+secrets.json
+secrets.yml
+secrets.yaml
+credentials.json
+service-account*.json
+*.secret
+*.secrets
+.aws/
+.azure/
+.gcloud/
+.kube/
+# NOTE: .npmrc is often a legitimate project config. If yours holds auth
+# tokens, uncomment the next line.
+# .npmrc
+
+# Infrastructure state and variables (can contain secrets)
+terraform.tfvars
+*.auto.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+.vagrant/
+
+
+# -----------------------------------------------------------------------------
+# Operating system files
+# -----------------------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.DocumentRevisions-V100
+.VolumeIcon.icns
+.apdisk
+
+# Windows (including the WSL "downloaded from the internet" markers)
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*:Zone.Identifier
+*.lnk
+*.stackdump
+
+# Linux
+*~
+.directory
+.fuse_hidden*
+.nfs*
+.Trash-*
